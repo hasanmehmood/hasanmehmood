@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Hassan+Mehmood;Data+Engineer+%7C+AI+Automations+%26+MCP;Building+tools+that+save+time+and+stay+safe)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=780&lines=Hi%2C+I'm+Hassan+Mehmood;Data+Engineer+%7C+AI+Automations+%26+MCP;Building+tools+that+save+time+and+stay+safe)](https://git.io/typing-svg)
 
 </div>
 
@@ -48,6 +48,7 @@ I'm also deep into AI agents, MCP integrations, and least-privilege security —
 
 ### AI & Agents
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-1a1a2e?style=for-the-badge&logo=anthropic&logoColor=white)
 
 ### Cloud & DevOps
@@ -58,6 +59,7 @@ I'm also deep into AI agents, MCP integrations, and least-privilege security —
 
 ### Frameworks
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![DSPy](https://img.shields.io/badge/DSPy-FFD21E?style=for-the-badge&logo=python&logoColor=3776AB)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232a?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
